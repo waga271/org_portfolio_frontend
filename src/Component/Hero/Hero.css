@@ -1,0 +1,82 @@
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.heroimage img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover; /* Ensures the image doesn't stretch */
+  border: 4px solid rgb(235, 11, 134);
+}
+
+.headline h1 {
+  font-size: 50px;
+  color: white;
+  width: 80%; /* Increased for better readability */
+  margin: 0 auto;
+  line-height: 1.2;
+}
+
+.headline h1 span {
+  /* Fixed the typo 'tex' to 'text' */
+  background: linear-gradient(90deg, rgb(235, 11, 134), rgb(162, 84, 235));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.herodescription p {
+  color: #d1d1d1;
+  font-size: 22px;
+  max-width: 600px;
+}
+
+.herobutton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.herobutton button {
+  padding: 15px;
+  width: 200px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.5s; /* Faster transition feels more responsive */
+}
+
+/* Primary Button */
+.herobutton .contactwith {
+  background-color: rgb(240, 117, 158);
+  color: white;
+  border: 2px solid transparent;
+}
+
+.herobutton .contactwith:hover {
+  background-color: transparent;
+  border: 2px solid rgb(240, 117, 158);
+  color: white;
+}
+
+/* Resume Button */
+.herobutton .resume {
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.herobutton .resume:hover {
+  background-color: white;
+  color: black;
+}

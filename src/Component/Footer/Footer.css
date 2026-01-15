@@ -1,0 +1,48 @@
+.footer {
+  margin-top: 50px;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  background-color: #111;
+}
+
+.footerInfo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 80%;
+  gap: 20px;
+}
+
+.footerInfo p {
+  color: white;
+  font-size: 18px;
+  margin: 0;
+}
+
+.footerInfo ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footerInfo ul li {
+  font-size: 18px;
+}
+
+.footerInfo ul li a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footerInfo ul li a:hover {
+  color: #1baf00;
+}

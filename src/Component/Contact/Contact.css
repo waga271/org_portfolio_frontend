@@ -1,0 +1,172 @@
+.contact {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  width: 80%;
+  margin: auto;
+}
+.contacttitle h1 {
+  font-size: 80px;
+  color: white;
+  text-align: center;
+}
+.contactbody {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+.contactleft {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.contactleft h1 {
+  background: linear-gradient(#1baf00 0.36%, #2506f5);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 50px;
+}
+.contactleft p {
+  color: white;
+  font-size: 20px;
+}
+.contactleft ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.contactleft ul li {
+  list-style: none;
+  color: white;
+  font-size: 20px;
+}
+.contactleft ul li span {
+  color: blueviolet;
+  font-size: 22px;
+  font-weight: 700;
+}
+.contactright {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  width: 60%;
+}
+.contactright label {
+  font-size: 22px;
+  color: white;
+}
+.contactright input {
+  padding: 15px;
+  font-size: 20px;
+  border: none;
+  background-color: rgb(28, 27, 27);
+  color: white;
+  border-radius: 50px;
+}
+.contactButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.contactButton Button {
+  background: linear-gradient(#1baf00 0.36%, 2506f5);
+  padding: 20px;
+  width: 200px;
+  font-size: 20px;
+  color: white;
+  border-radius: 50px;
+  border: none;
+}
+.contact {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  width: 80%;
+  margin: auto;
+}
+.contacttitle h1 {
+  font-size: 80px;
+  color: white;
+  text-align: center;
+}
+.contactbody {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+.contactleft {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.contactleft h1 {
+  background: linear-gradient(#1baf00 0.36%, #2506f5);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 50px;
+}
+.contactleft p {
+  color: white;
+  font-size: 20px;
+}
+.contactleft ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.contactleft ul li {
+  list-style: none;
+  color: white;
+  font-size: 20px;
+}
+.contactleft ul li span {
+  color: rgb(83, 161, 233);
+  font-size: 22px;
+  font-weight: 700;
+}
+.contactright {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  width: 60%;
+}
+.contactright label {
+  font-size: 22px;
+  color: white;
+}
+.contactright input {
+  padding: 15px;
+  font-size: 20px;
+  border: none;
+  background-color: rgb(28, 27, 27);
+  color: white;
+  border-radius: 50px;
+}
+.contactButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.contactButton Button {
+  background: linear-gradient(#1baf00 0.36%, 2506f5);
+  padding: 20px;
+  width: 200px;
+  font-size: 20px;
+  color: black;
+  border-radius: 50px;
+  border: none;
+}
+.contactButton button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}

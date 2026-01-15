@@ -1,0 +1,49 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%; /* 80% lunasu yichalal gin 90% le responsive yishalal */
+  margin: 20px auto;
+}
+
+/* Space mehalu lay mehon alebet */
+.navbar .logo img {
+  width: 100px;
+}
+
+.navbar nav ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 30px; /* Be % kifenta be Pixel bitetekemi yishalal */
+  padding: 0;
+}
+
+.navbar nav ul li a {
+  text-decoration: none;
+  color: white; /* Or black based on your background */
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Active State (Underline) */
+.underline {
+  border-bottom: 3px solid rgb(162, 84, 235); /* Button-u color ga ande ayinet bihon yimiretal */
+  padding-bottom: 5px;
+}
+
+.navbutton button {
+  background-color: rgb(162, 84, 235);
+  padding: 12px 25px; /* Paddingu liyenes yichalal */
+  border-radius: 50px;
+  font-size: 18px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.4s; /* Transitionu buttonu lay mehon alebet */
+}
+
+.navbutton button:hover {
+  transform: scale(1.05);
+  background-color: rgb(140, 60, 210);
+}

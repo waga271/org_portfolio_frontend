@@ -1,0 +1,19 @@
+.portfolio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin: 50px;
+}
+.portfoliotitle h1 {
+  font-size: 80px;
+  color: white;
+}
+.portfoliocomponent {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+
+  gap: 30px;
+}
