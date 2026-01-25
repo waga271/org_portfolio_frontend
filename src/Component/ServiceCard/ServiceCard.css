@@ -1,43 +1,65 @@
 .ServiceCard {
+  padding: 40px;
+  border-radius: 15px;
+  border: 2px solid #f1f1f1;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  gap: 10px;
-  border: 2px solid white;
-  width: 33%;
-  min-height: 500px;
-  padding: 10px;
-  border-radius: 10px;
-  transition: 1s;
+  gap: 20px;
+  transition: all 0.4s ease-in-out;
+  background: white;
+  position: relative;
+  overflow: hidden;
 }
 
-.ServiceCard:hover {
-  border: 2px solid #ff00ff;
-  background-image: linear-gradient(45deg, #3f0028, #58235800);
-  transform: scale(1.03);
+/* The ID number (01, 02, etc.) */
+.card-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #333;
+  transition: 0.4s;
 }
 
-.ServiceCard h2 {
-  font-size: 35px;
-  color: white;
-}
-
-.ServiceCard h1 {
-  font-size: 50px;
-  background: linear-gradient(270deg, #df8908 10%, #b415ff 100%);
-  background-clip: text;
+.card-title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  background: linear-gradient(270deg, #ff4a57 0%, #ff9068 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
-.ServiceCard p {
-  font-size: 20px;
-  color: white;
-  line-height: 1.5;
+.card-desc {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #666;
+  transition: 0.4s;
 }
 
-.ServiceCard a {
+.readmore {
+  text-decoration: none;
+  font-weight: 700;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+  transition: 0.4s;
+}
+
+/* Hover Effects */
+.ServiceCard:hover {
+  background: linear-gradient(270deg, #ff4a57 0%, #ff9068 100%);
+  transform: translateY(-10px);
+  border-color: transparent;
+}
+
+.ServiceCard:hover .card-number,
+.ServiceCard:hover .card-desc,
+.ServiceCard:hover .readmore {
   color: white;
-  margin-top: 30px;
-  font-size: 30px;
+}
+
+/* Arrow animation on hover */
+.ServiceCard:hover .readmore span {
+  transform: translateX(10px);
+  transition: 0.4s;
 }

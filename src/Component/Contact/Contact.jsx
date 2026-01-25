@@ -1,43 +1,51 @@
 import React from "react";
 import "./Contact.css";
+
 function Contact() {
   return (
-    <div className="contact">
+    /* Added id="contact" for your smooth scroll system */
+    <div className="contact" id="contact">
       <div className="contacttitle">
         <h1>Get in touch</h1>
       </div>
       <div className="contactbody">
         <div className="contactleft">
-          <h1>let's talk</h1>
+          <h1>Let's talk</h1>
           <p>
-            if you have any client which you frontend web developer you can get
-            the following social media
+            I'm currently available to take on new projects. If you're looking
+            for a frontend developer, feel free to reach out through any of
+            these channels:
           </p>
-          <ul>
-            <li>
-              <span>Email:-</span> wagaye793@gmail.com
-            </li>
-            <li>
-              <span>PHONE:-</span>0906977055
-            </li>
-            <li>
-              <span>location:-</span>injibara,Ethiopia
-            </li>
-          </ul>
+          <div className="contact-details">
+            <div className="contact-item">
+              <span>Email:</span> wagaye793@gmail.com
+            </div>
+            <div className="contact-item">
+              <span>Phone:</span> +251 906977055
+            </div>
+            <div className="contact-item">
+              <span>Location:</span> Injibara, Ethiopia
+            </div>
+          </div>
         </div>
-        <div className="contactright">
-          <label htmlFor="">your Name</label>
-          <input type="text" placeholder="Enter your Name" />
-          <label htmlFor="">your Email</label>
-          <input type="text" placeholder="your Email" />
-          <label htmlFor="">write yor message</label>
-          <textarea type="text" placeholder="Enter your message" />
-        </div>
-      </div>
-      <div className="contactButton">
-        <button>submit</button>
+
+        <form className="contactright">
+          <label>Your Name</label>
+          <input type="text" placeholder="Enter your name" name="name" />
+
+          <label>Your Email</label>
+          <input type="email" placeholder="Enter your email" name="email" />
+
+          <label>Write your message here</label>
+          <textarea placeholder="Enter your message" rows="6" name="message" />
+
+          <button type="submit" className="submit-btn">
+            Submit now
+          </button>
+        </form>
       </div>
     </div>
   );
 }
+
 export default Contact;

@@ -1,25 +1,26 @@
 .about {
+  padding: 80px 10%;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  margin: 50px auto;
+  gap: 40px;
 }
+
 .aboutTitle h1 {
-  font-size: 80px;
-  color: white;
-  margin-top: 50px auto;
+  font-size: 3rem;
+  font-weight: 700;
 }
+
 .aboutbody {
   display: flex;
-  justify-content: center;
-  gap: 50px;
-  width: 90%;
-  margin: auto;
+  gap: 60px;
+  align-items: flex-start;
 }
+
 .aboutImage img {
-  width: 400px;
-  border-radius: 100px;
+  width: 300px;
+  border-radius: 15px;
+  box-shadow: 10px 10px 20px rgba(241, 227, 227, 0.1);
 }
 
 .aboutDescAndSkill {
@@ -27,39 +28,46 @@
   flex-direction: column;
   gap: 30px;
 }
-.aboutDescription {
-  display: flex;
-  flex-direction: column;
-  align-content: center;
-  justify-content: center;
-  gap: 10px;
-}
+
 .aboutDescription p {
-  color: white;
-  font-size: 20px;
-  line-height: 1.5;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: hsl(0, 30%, 92%);
 }
+
 .aboutSkill ul {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 15px;
-  color: white;
-}
-.aboutSkill ul li {
-  display: flex;
   list-style: none;
-  align-items: center;
-  gap: 30px;
+  padding: 0;
 }
-.aboutSkill ul li span hr {
-  background-color: rgb(245, 123, 218);
-  height: 10px;
-  width: 500px;
-  border-radius: 50px;
+
+.aboutSkill li {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  min-width: 400px;
+}
+
+.aboutSkill span {
+  flex-grow: 1;
+}
+
+/* Designing the Skill Bars */
+.aboutSkill hr {
+  height: 8px;
+  border-radius: 10px;
+  background: linear-gradient(270deg, #ff4a57 0%, #ff9068 100%);
   border: none;
 }
-.aboutSkill ul li span hr:hover {
-  width: 750px;
-  transition: 1s;
+
+/* Responsive for Mobile */
+@media (max-width: 768px) {
+  .aboutbody {
+    flex-direction: column;
+    align-items: center;
+  }
+  .aboutSkill li {
+    min-width: 100%;
+  }
 }

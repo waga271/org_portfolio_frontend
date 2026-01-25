@@ -1,33 +1,73 @@
-.imagewithheadline {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+.portfoliocard {
+  overflow: hidden;
+  border-radius: 15px;
   position: relative;
-  border: 2px solid white;
-  border-radius: 10px;
+  background: #000; /* Background color for the overlay contrast */
 }
-.imagewithheadline img {
-  width: 300px;
-  margin-right: 100px;
+
+.portfolio-image-container {
+  position: relative;
+  width: 100%;
+  height: 300px; /* Adjust based on your design */
+  cursor: pointer;
 }
-.imagewithheadline h1 {
+
+.portfolio-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* Dark overlay that appears on hover */
+.portfolio-overlay {
   position: absolute;
-  margin: auto;
-  width: 450px;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 74, 87, 0.85); /* Your brand color with transparency */
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  padding: 20px;
 }
-.imagewithheadline h1 a {
-  text-decoration: none;
+
+.overlay-content h1 {
   color: white;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  transform: translateY(20px);
+  transition: transform 0.4s ease;
 }
-.portfoliocard:hover {
-  border: 2px solid #ff00ff;
-  background-image: linear-gradient(45deg, #3f0028, #58235800);
-  transform: scale(1.03);
-  transition: 0.5s;
+
+.overlay-content p {
+  color: #eee;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+.read-more {
+  color: white;
+  font-weight: bold;
+  border: 1px solid white;
+  padding: 5px 15px;
   border-radius: 20px;
+  font-size: 0.8rem;
+}
+
+/* Hover Effects */
+.portfoliocard:hover img {
+  transform: scale(1.1);
+}
+
+.portfoliocard:hover .portfolio-overlay {
+  opacity: 1;
+}
+
+.portfoliocard:hover .overlay-content h1 {
+  transform: translateY(0);
 }

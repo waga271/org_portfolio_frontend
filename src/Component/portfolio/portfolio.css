@@ -1,19 +1,53 @@
 .portfolio {
+  padding: 80px 10%;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  gap: 30px;
-  margin: 50px;
+  gap: 50px;
 }
-.portfoliotitle h1 {
-  font-size: 80px;
-  color: white;
-}
-.portfoliocomponent {
-  align-items: center;
-  justify-content: center;
-  display: flex;
 
-  gap: 30px;
+.portfoliotitle h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* The Grid System */
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 projects per row */
+  gap: 40px;
+  width: 100%;
+}
+
+.portfolio-btn button {
+  padding: 15px 50px;
+  border-radius: 50px;
+  border: 2px solid #333;
+  background: transparent;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.portfolio-btn button:hover {
+  background: #333;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Responsive Logic */
+@media (max-width: 1024px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 per row on tablet */
+  }
+}
+
+@media (max-width: 768px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr; /* 1 per row on mobile */
+  }
+  .portfoliotitle h1 {
+    font-size: 2.5rem;
+  }
 }

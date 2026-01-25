@@ -1,172 +1,102 @@
 .contact {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  gap: 30px;
-  width: 80%;
-  margin: auto;
-}
-.contacttitle h1 {
-  font-size: 80px;
-  color: white;
-  text-align: center;
-}
-.contactbody {
-  display: flex;
   align-items: center;
   justify-content: center;
   gap: 50px;
+  padding: 80px 10%;
 }
+
+.contacttitle h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+}
+
+.contactbody {
+  display: flex;
+  gap: 100px;
+  width: 100%;
+}
+
+/* Left Side (Info) */
 .contactleft {
   display: flex;
   flex-direction: column;
   gap: 20px;
+  flex: 1;
 }
+
 .contactleft h1 {
-  background: linear-gradient(#1baf00 0.36%, #2506f5);
-  background-clip: text;
+  font-size: 3rem;
+  background: linear-gradient(270deg, #ff4a57 0%, #ff9068 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  font-size: 50px;
 }
+
 .contactleft p {
-  color: white;
-  font-size: 20px;
+  max-width: 350px;
+  color: #555;
+  font-size: 1.1rem;
+  line-height: 1.6;
 }
-.contactleft ul {
+
+.contact-details {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 20px;
 }
-.contactleft ul li {
-  list-style: none;
-  color: white;
-  font-size: 20px;
+
+.contact-item span {
+  font-weight: bold;
+  color: #333;
 }
-.contactleft ul li span {
-  color: blueviolet;
-  font-size: 22px;
-  font-weight: 700;
-}
+
+/* Right Side (Form) */
 .contactright {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  gap: 20px;
-  width: 60%;
+  align-items: start;
+  gap: 15px;
+  flex: 1;
 }
+
 .contactright label {
-  font-size: 22px;
-  color: white;
+  color: #333;
+  font-size: 1.1rem;
+  font-weight: 500;
 }
-.contactright input {
+
+.contactright input,
+.contactright textarea {
+  width: 100%;
   padding: 15px;
-  font-size: 20px;
+  border-radius: 4px;
+  background: #f8f8f8;
+  border: 1px solid #ddd;
+  color: #333;
+  font-family: inherit;
+}
+
+.submit-btn {
   border: none;
-  background-color: rgb(28, 27, 27);
   color: white;
+  background: linear-gradient(270deg, #ff4a57 0%, #ff9068 100%);
+  padding: 15px 40px;
   border-radius: 50px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 20px;
 }
-.contactButton {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-}
-.contactButton Button {
-  background: linear-gradient(#1baf00 0.36%, 2506f5);
-  padding: 20px;
-  width: 200px;
-  font-size: 20px;
-  color: white;
-  border-radius: 50px;
-  border: none;
-}
-.contact {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 30px;
-  width: 80%;
-  margin: auto;
-}
-.contacttitle h1 {
-  font-size: 80px;
-  color: white;
-  text-align: center;
-}
-.contactbody {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 50px;
-}
-.contactleft {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-.contactleft h1 {
-  background: linear-gradient(#1baf00 0.36%, #2506f5);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  font-size: 50px;
-}
-.contactleft p {
-  color: white;
-  font-size: 20px;
-}
-.contactleft ul {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-.contactleft ul li {
-  list-style: none;
-  color: white;
-  font-size: 20px;
-}
-.contactleft ul li span {
-  color: rgb(83, 161, 233);
-  font-size: 22px;
-  font-weight: 700;
-}
-.contactright {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 20px;
-  width: 60%;
-}
-.contactright label {
-  font-size: 22px;
-  color: white;
-}
-.contactright input {
-  padding: 15px;
-  font-size: 20px;
-  border: none;
-  background-color: rgb(28, 27, 27);
-  color: white;
-  border-radius: 50px;
-}
-.contactButton {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-}
-.contactButton Button {
-  background: linear-gradient(#1baf00 0.36%, 2506f5);
-  padding: 20px;
-  width: 200px;
-  font-size: 20px;
-  color: black;
-  border-radius: 50px;
-  border: none;
-}
-.contactButton button:hover {
+
+.submit-btn:hover {
   transform: scale(1.05);
-  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contactbody {
+    flex-direction: column;
+    gap: 50px;
+  }
 }
